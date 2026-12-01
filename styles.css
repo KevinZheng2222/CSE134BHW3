@@ -162,6 +162,11 @@ iframe {
 	border: 0;
 }
 
+iframe:focus,
+iframe:focus-visible {
+	outline-offset: -3px;
+}
+
 
 /* Forms */
 
