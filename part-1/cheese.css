@@ -1,0 +1,63 @@
+/* Cheese - Kevin Zheng https://github.com/KevinZheng2222/CSE134BHW3 */
+
+body {
+    margin: 0 auto;
+    max-width: 40rem;
+    padding: 1.5rem;
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 1.25rem;
+	line-height: 1.5;
+	color: black;
+	background-color: #FFA600;   /* Standard Cheese (Orange-Yellow) */
+}
+
+h1 {
+	font-size: 1.75rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+    color: blueviolet;
+}
+
+/* Both h2 rules have the same selector and specificity and both set color,
+    however because the second rule is later it will override
+     the first rule of blueviolet with darkcyan instead.*/
+h2 {
+	color: darkcyan;
+}
+
+.latin {
+	font-style: italic;
+}
+
+#warning {
+	background-color: red;
+    color: white;
+    padding: 2rem;
+}
+
+blockquote {
+	border: 3px solid white;
+    margin: 1.5rem;
+    padding: 2rem;
+}
+
+a {
+	color: darkblue;
+	text-underline-offset: 0.15em;
+}
+
+a:hover {
+	text-decoration-thickness: 3px;
+}
+
+:focus{
+	outline: 3px solid darkred;
+	outline-offset: 3px;
+}
+
+input,
+button {
+	font: inherit;
+}

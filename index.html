@@ -8,15 +8,7 @@
 	<meta name="author" content="Kevin Zheng">
 	<title>My Beginner's Lore Guide to Warhammer 40,000</title>
 	<link href="images/favicon.ico" rel="icon" />
-	<style>
-        header, nav, main, section, footer {
-                border: 1px solid black;
-            }
-        wh40-intro { 
-            display: block; 
-            border: 1px solid black; 
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 	<script>
 		class MyHello extends HTMLElement {
         	connectedCallback() {
@@ -29,7 +21,7 @@
 
 <body>
 	<header>
-		<a href = "/" rel="home">
+		<a href = "index.html" rel="home">
 			<picture>
             <img src = "images/Imperial_aquilla.png" alt="">
             </picture>
@@ -41,7 +33,7 @@
 
         <nav> 
             <ul>
-            <li><a href= "index.html">Home</a></li>
+            <li><a href= "index.html" aria-current="page">Home</a></li>
             <li>History</li>
             <li>Factions</li>
             <li>Characters</li>
@@ -58,13 +50,13 @@
             <p>A grimdark science-fantasy universe located in the darkness of space, far into the future of 40,000 AD where humanity fights for its survival against <strong><em>everything</em></strong>.</p>
             <br>
             <p>A video from Games Workshop showing a glimpse of the universe</p>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/l0hD3KBwoiA?si=QSsnOG60_WS1PgcG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/l0hD3KBwoiA?si=QSsnOG60_WS1PgcG" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </wh40-intro>
         <hr>
         <section>
 			<h3>Faction Time</h3>
             <div>
-                <button>Click Me For Random Faction</button>
+                <button type="button">Click Me For Random Faction</button>
                 <noscript>
                     <p>Welcome to Warhammer 40K faction randomizer, but it seems your JavaScript is disabled.</p>
                 </noscript>
